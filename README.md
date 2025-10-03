@@ -1,0 +1,2 @@
+Kasirin - Aplikasi Kasir (Point of Sale) 🛒
+Kasirin adalah aplikasi Point of Sale (POS) berbasis web yang modern, dibangun menggunakan Laravel. Aplikasi ini dirancang untuk membantu mengelola transaksi penjualan, manajemen produk, dan pelaporan bisnis secara efisien untuk toko kecil hingga menengah.
